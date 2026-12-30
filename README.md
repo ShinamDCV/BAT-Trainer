@@ -1,16 +1,18 @@
 # DSA Progress Dashboard
 
+![Total Solved](https://img.shields.io/badge/Total%20Solved-81-2ea44f?style=for-the-badge)
+![LeetCode](https://img.shields.io/badge/LeetCode-27-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)
+![Codeforces Solved](https://img.shields.io/badge/Codeforces-54-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)
+![Codeforces Rating](https://img.shields.io/badge/CF%20Rating-911%20(newbie)-6f42c1?style=for-the-badge)
+
 Combined tracker for **LeetCode** and **Codeforces** (auto-updated daily via GitHub Actions).
+*Last updated:* `2026-12-30 17:28 UTC`
 
-*Last updated:* `2026-12-30 16:59 UTC`
+---
 
-## Overview
+## Activity Heatmap
 
-| Metric | Count |
-| --- | --- |
-| **Total Unique Problems Solved** | **81** |
-| LeetCode Solved | 27 |
-| Codeforces Solved | 54 |
+![Combined Activity Heatmap](assets/heatmap.svg)
 
 ---
 
@@ -18,12 +20,12 @@ Combined tracker for **LeetCode** and **Codeforces** (auto-updated daily via Git
 
 Profile: [Shinam](https://leetcode.com/u/Shinam/)
 
-| Difficulty | Solved | Total |
-| --- | --- | --- |
-| Easy | 18 | 983 |
-| Medium | 9 | 2168 |
-| Hard | 0 | 1006 |
-| **All** | **27** | **4157** |
+| Difficulty | Solved | Total | Progress |
+| --- | --- | --- | --- |
+| Easy | 18 | 983 | `░░░░░░░░░░░░░░░░ 1.8%` |
+| Medium | 9 | 2168 | `░░░░░░░░░░░░░░░░ 0.4%` |
+| Hard | 0 | 1006 | `░░░░░░░░░░░░░░░░ 0.0%` |
+| **All** | **27** | **4157** | **`░░░░░░░░░░░░░░░░ 0.6%`** |
 
 * **Current Streak:** 0 days
 * **Total Active Days:** 0
@@ -33,6 +35,8 @@ Profile: [Shinam](https://leetcode.com/u/Shinam/)
 ## Codeforces
 
 Profile: [ShinamDCV](https://codeforces.com/profile/ShinamDCV)
+
+![Codeforces Rating History](assets/cf_rating.svg)
 
 | Metric | Value |
 | --- | --- |
