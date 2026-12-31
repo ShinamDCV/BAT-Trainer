@@ -5,3 +5,11 @@
           git add README.md assets/
           git diff --cached --quiet || git commit -m "chore: update DSA dashboard"
           git push
+
+- name: Move new LeetCode solution folders into leetcode/
+        run: |
+          mkdir -p leetcode
+          for dir in [0-9]*-*/; do
+            [ -d "$dir" ] || continue
+            git mv "$dir" "leetcode/$dir"
+          done
